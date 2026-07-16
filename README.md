@@ -1,9 +1,14 @@
 # lfazliev
 
-I run self-hosted **LiveKit** and **Jitsi** deployments in production — for EU and
-regulated teams (telehealth, notarization, legal) that need media *and* telemetry
-to stay inside their own jurisdiction, and for high-volume products where
-per-minute cloud pricing stops making sense.
+LiveKit/WebRTC production ops is my lane: production audits, EU-jurisdiction
+deployments and ops retainers, for EU and regulated teams (telehealth,
+notarization, legal) that need media *and* telemetry to stay inside their own
+jurisdiction, and for high-volume products where per-minute cloud pricing
+stops making sense.
+
+Where that comes from: two years of LiveKit/WebRTC in production (Cloud: app,
+SIP, egress) on a video product with per-minute billing, plus a self-hosted
+lab that every claim in my public repos is verified against.
 
 **What I fix**
 
@@ -13,7 +18,9 @@ per-minute cloud pricing stops making sense.
 - **Production incidents** — memory leaks (goroutine / agent worker buffers),
   SIP↔WebRTC latency, TURN/ICE failures on enterprise networks
 - **Observability** — Prometheus alerts that page you *before* users notice:
-  RSS slope, join-time p95 from synthetic probes, ICE/TURN failure rate
+  RSS slope, ICE/TURN failure rate, server-side join p95
+  ([rules + metrics inventory](https://github.com/lfazliev/livekit-prometheus-alerts),
+  promtool-tested against a live server)
 
 **Work with me** — fixed-scope production audits, EU-jurisdiction deployments,
 ops retainers with SLA → [fazliev.com](https://fazliev.com)

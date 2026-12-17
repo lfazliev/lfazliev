@@ -30,4 +30,4 @@ ops retainers with SLA → [fazliev.com](https://fazliev.com)
 Background: 3.5+ years building e-commerce and real-time SaaS
 (Node/Go, Vue/React, WebRTC/LiveKit).
 
-📫 lenar@fazliev.com · [Telegram](https://t.me/lfazliev)
+📫 [Telegram](https://t.me/lfazliev)
